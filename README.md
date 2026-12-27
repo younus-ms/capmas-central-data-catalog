@@ -1,5 +1,8 @@
 # كتالوج تعداد مصر — الكتالوج المركزي للبيانات (CAPMAS)
 
+**أسئلة يجيبها:** أي الدراسات تتيح ملفاتها؟ وأيها يعلن بيانات غير متاحة؟
+**Questions it answers:** Which studies release their files, and which declare their data unavailable?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -125,3 +128,17 @@ See the Arabic section above; the tree is identical.
 - Opens in a current Chrome, Edge or Firefox. No installation.
 - Numbers use Latin digits in both languages so they paste into Excel cleanly.
 - “Download CSV” writes UTF-8 with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.
